@@ -1,0 +1,15 @@
+<h1>Welcome to the Web Server</h1>
+
+<form action="/search" method="get" id="searchForm">
+  <input
+    type="text"
+    name="term"
+    id="termInput"
+    placeholder="Search term"
+    required
+    maxlength="50"
+    pattern="^[a-zA-Z0-9\s\-_]+$"
+    title="Search term can only contain letters, numbers, spaces, hyphens, and underscores."
+  >
+  <button type="submit">Submit</button>
+</form>
